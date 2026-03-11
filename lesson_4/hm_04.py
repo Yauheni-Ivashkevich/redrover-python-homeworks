@@ -4,10 +4,9 @@
 Выведите список numbers на экран.
 
 Ответ: [0, 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 90, 96] '''
-import numbers
 
 # numbers = []
-# for item in range(1, 100):
+# for item in range(1, 101):
 #     if item % 2 == 0 and item % 3 == 0:
 #         numbers.append(item) # append(item) добавляет элемент кот. соответсвуют условиям в конец списка numbers
 # print(numbers)
@@ -23,7 +22,7 @@ import numbers
 # numbers = []
 #
 # for item in items:
-#     if type(item) == int or type(item) == float:
+#     type(item) in (int, float) # упростил и заменил вместо прежнего - if type(item) == int or type(item) == float:
 #         numbers.append(item) # append(item) добавляет элемент типа int and float в конец списка numbers
 # print(sum(numbers)) # возвращает сумму элементов numbers
 
