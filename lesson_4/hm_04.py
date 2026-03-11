@@ -22,7 +22,7 @@
 # numbers = []
 #
 # for item in items:
-#     type(item) in (int, float) # упростил и заменил вместо прежнего - if type(item) == int or type(item) == float:
+#     if type(item) in (int, float): # упростил и заменил вместо прежнего - if type(item) == int or type(item) == float:
 #         numbers.append(item) # append(item) добавляет элемент типа int and float в конец списка numbers
 # print(sum(numbers)) # возвращает сумму элементов numbers
 
